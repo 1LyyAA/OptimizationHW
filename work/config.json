@@ -1,5 +1,5 @@
 {
-  "workers": 1,
+  "workers": 4,
   "matrix_storage": "per_worker",
   "scan_order": "columns"
 }
